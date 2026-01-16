@@ -10,3 +10,4 @@ InfiniGym/runs
 InfiniGym/logs
 InfiniGym/videos
 assets/
+*.egg-info
