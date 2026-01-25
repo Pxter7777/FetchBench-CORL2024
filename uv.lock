@@ -377,6 +377,11 @@ wheels = [
 ]
 
 [[package]]
+name = "contact-graspnet-pytorch"
+version = "0.0.0"
+source = { editable = "third_party/contact_graspnet_pytorch" }
+
+[[package]]
 name = "contourpy"
 version = "1.1.1"
 source = { registry = "https://pypi.org/simple" }
@@ -654,6 +659,7 @@ dependencies = [
     { name = "comm" },
     { name = "configargparse" },
     { name = "constantly" },
+    { name = "contact-graspnet-pytorch" },
     { name = "contourpy" },
     { name = "cycler" },
     { name = "cython" },
@@ -846,6 +852,7 @@ requires-dist = [
     { name = "comm", specifier = "==0.2.2" },
     { name = "configargparse", specifier = "==1.7" },
     { name = "constantly", specifier = "==23.10.4" },
+    { name = "contact-graspnet-pytorch", editable = "third_party/contact_graspnet_pytorch" },
     { name = "contourpy", specifier = "==1.1.1" },
     { name = "cycler", specifier = "==0.12.1" },
     { name = "cython", specifier = "==3.0.7" },

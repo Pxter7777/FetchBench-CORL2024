@@ -189,6 +189,7 @@ dependencies = [
     # third_Party
     "isaacgym",
     "nvidia_curobo",
+    "contact_graspnet_pytorch",
 ]
 
 [tool.uv]
@@ -206,6 +207,7 @@ torchvision = [
 ]
 isaacgym = { path = "./third_party/isaacgym/python", editable = true }
 nvidia_curobo = { path = "./third_party/curobo", editable = true }
+contact_graspnet_pytorch = { path = "./third_party/contact_graspnet_pytorch", editable = true }
 
 [[tool.uv.index]]
 name = "pytorch-cu117"
@@ -222,3 +224,6 @@ requires = [
     "wheel"
 ]
 build-backend = "setuptools.build_meta"
+
+[tool.uv.extra-build-dependencies]
+contact-graspnet-pytorch = ["numpy"]

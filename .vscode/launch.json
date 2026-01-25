@@ -30,5 +30,23 @@
                 "scene=benchmark_eval/RigidObjDesk_0",
             ]
         },
+        {
+            "name": "eval: FetchMeshCuroboPtdCGNBeta",
+            "type": "debugpy",
+            "python": "${workspaceFolder}/.venv/bin/python",
+            "request": "launch",
+            "cwd": "${workspaceFolder}/InfiniGym",
+            "program": "isaacgymenvs/eval.py",
+            "console": "integratedTerminal",
+            "env": {
+                "CUDA_HOME": "/usr/local/cuda-11.7/",
+                "ASSET_PATH": "${workspaceFolder}/assets/",
+                "VK_ICD_FILENAMES": "/usr/share/vulkan/icd.d/nvidia_icd.json"
+            },
+            "args": [
+                "task=FetchMeshCuroboPtdCGNBeta",
+                "scene=benchmark_eval/RigidObjDesk_0",
+            ]
+        },
     ]
 }

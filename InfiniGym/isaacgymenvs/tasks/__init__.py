@@ -34,7 +34,12 @@ isaacgym_task_map = {
     "FetchPtdImitCuroboCGN": FetchPtdImitCuroboCGN
 }
 
-
+try:
+    from .fetch.fetch_mesh_curobo_cgn_beta import FetchMeshCuroboPtdCGNBeta
+    isaacgym_task_map["FetchMeshCuroboPtdCGNBeta"] = FetchMeshCuroboPtdCGNBeta
+except:
+    print("============================================================")
+    print("Import Error: Additional Method Excluded.")
 try:
     # OMPL
     from .fetch.fetch_mesh_pyompl import FetchMeshPyompl
